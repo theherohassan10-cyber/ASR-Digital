@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سلة المشتريات | ASR Digital</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <h2>ASR Digital</h2>
+    <nav>
+        <a href="index.html">الرئيسية</a>
+        <a href="products.html">المنتجات</a>
+        <a href="cart.html">السلة</a>
+        <a href="login.html">حسابي</a>
+    </nav>
+</header>
+
+<main class="amazon-cart">
+
+    <h1>سلة التسوق</h1>
+
+    <div class="cart-layout">
+
+        <section class="cart-products">
+            <div class="cart-top">
+                <h2>منتجاتك</h2>
+                <span>السعر</span>
+            </div>
+
+            <div id="cart-items"></div>
+
+            <div class="cart-bottom">
+                <button onclick="clearCart()">حذف جميع المنتجات</button>
+            </div>
+        </section>
+
+        <aside class="cart-summary">
+            <h2>ملخص الطلب</h2>
+
+            <p>
+                المجموع:
+                <strong id="total">0 ر.ع</strong>
+            </p>
+
+            <hr>
+
+            <h3>
+                الإجمالي:
+                <span id="summary-total">0 ر.ع</span>
+            </h3>
+
+            <button class="checkout-btn" disabled>
+                إكمال الطلب قريباً
+            </button>
+
+            <small>سيتم تفعيل إكمال الطلب لاحقاً.</small>
+        </aside>
+
+    </div>
+
+</main>
+
+<footer>
+    جميع الحقوق محفوظة © ASR Digital
+</footer>
+
+<script src="js/cart.js"></script>
+
+</body>
+</html>

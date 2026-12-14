@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إنشاء حساب | ASR Digital</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <h2>ASR Digital</h2>
+    <nav>
+        <a href="index.html">الرئيسية</a>
+        <a href="products.html">المنتجات</a>
+        <a href="cart.html">السلة</a>
+    </nav>
+</header>
+
+<main>
+    <div class="product-card" style="width:100%;max-width:400px">
+        <h1>إنشاء حساب جديد</h1>
+        <p>انضم إلى ASR Digital</p>
+
+        <form id="registerForm">
+            <input type="text" id="name"
+                placeholder="الاسم الكامل" required>
+
+            <input type="email" id="email"
+                placeholder="البريد الإلكتروني" required>
+
+            <input type="password" id="password"
+                placeholder="كلمة المرور" minlength="8" required>
+
+            <button type="submit">إنشاء الحساب</button>
+        </form>
+
+        <p style="margin-top:20px">
+            لديك حساب بالفعل؟
+            <a href="login.html">تسجيل الدخول</a>
+        </p>
+    </div>
+</main>
+
+<footer>
+    جميع الحقوق محفوظة © ASR Digital
+</footer>
+
+<script src="js/auth-demo.js"></script>
+
+</body>
+</html>

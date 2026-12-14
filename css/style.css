@@ -1,0 +1,815 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080811;
+    color: white;
+    direction: rtl;
+}
+
+/* رأس الموقع */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #11111f;
+    border-bottom: 1px solid #292344;
+}
+
+header h2 {
+    color: #a78bfa;
+    font-size: 26px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #8b5cf6;
+}
+
+/* الصفحة الرئيسية */
+
+main {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+
+    background: radial-gradient(
+        circle,
+        #25204c,
+        #080811 75%
+    );
+}
+
+main h1 {
+    font-size: 42px;
+    color: #bba4ff;
+    margin-bottom: 20px;
+}
+
+main p {
+    color: #c5c5d5;
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+main a {
+    background: #7948ed;
+    color: white;
+    text-decoration: none;
+    padding: 14px 30px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+main a:hover {
+    background: #6333d2;
+}
+
+/* أسفل الموقع */
+
+footer {
+    background: #11111f;
+    text-align: center;
+    padding: 25px;
+    color: #aaaabe;
+}
+
+/* تصميم الهاتف */
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    main h1 {
+        font-size: 30px;
+    }
+}
+/* بطاقات المنتجات */
+
+.products-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    padding: 50px 8%;
+}
+
+.product-card {
+    background: #141426;
+    border: 1px solid #302653;
+    border-radius: 16px;
+    padding: 25px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    border-color: #8b5cf6;
+    box-shadow: 0 10px 30px #7948ed33;
+}
+
+.product-card h3 {
+    color: #bba4ff;
+    margin-bottom: 12px;
+}
+
+.product-card p {
+    color: #c5c5d5;
+    margin-bottom: 18px;
+}
+
+.product-card button {
+    background: linear-gradient(135deg, #7948ed, #2563eb);
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.product-card button:hover {
+    opacity: 0.8;
+}
+/* تطوير صفحة المنتجات */
+
+.products-page {
+    width: 100%;
+    min-height: 80vh;
+    padding: 60px 7%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.products-page h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+    color: #c4b5fd;
+}
+
+.products-page > p {
+    color: #c5c5d5;
+    margin-bottom: 25px;
+}
+
+#search {
+    width: 100%;
+    max-width: 450px;
+    padding: 15px;
+    border: 1px solid #7948ed;
+    border-radius: 12px;
+    background: #141426;
+    color: white;
+    font-size: 16px;
+    outline: none;
+    margin-bottom: 35px;
+}
+
+#search:focus {
+    box-shadow: 0 0 15px #7948ed66;
+}
+
+.products-page .products-container {
+    width: 100%;
+    max-width: 1200px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.products-page .product-card {
+    width: 100%;
+    min-height: 230px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (max-width: 800px) {
+    .products-page .products-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .products-page .products-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* ASR DIGITAL - HOMEPAGE */
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 60px 8%;
+    gap: 40px;
+    background: radial-gradient(circle at 20% 50%, #24104d, #080812 65%);
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-label {
+    color: #a78bfa;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: white;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #9b72ff;
+}
+
+.hero p {
+    color: #c5c5d5;
+    font-size: 18px;
+    line-height: 2;
+}
+
+.hero-decoration {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.glow-circle {
+    width: 280px;
+    height: 280px;
+    border: 3px solid #8b5cf6;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 70px #713cff;
+}
+
+.glow-circle h2 {
+    font-size: 65px;
+    color: white;
+    margin: 0;
+}
+
+.glow-circle p {
+    color: #a78bfa;
+    letter-spacing: 5px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.primary-btn, .secondary-btn {
+    padding: 13px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+.primary-btn {
+    background: #793cff;
+    color: white;
+}
+
+.secondary-btn {
+    border: 1px solid #793cff;
+    color: white;
+}
+
+.features {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.feature-card {
+    background: #151522;
+    border: 1px solid #30204c;
+    padding: 30px;
+    border-radius: 15px;
+    color: white;
+}
+
+.feature-card p {
+    color: #aaa;
+}
+
+@media (max-width: 700px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+}/* ASR DIGITAL IMAGE GALLERY */
+
+.gallery {
+    padding: 70px 8%;
+    text-align: center;
+    background: #0b0b15;
+}
+
+.gallery h2 {
+    color: white;
+    font-size: 32px;
+}
+
+.gallery > p {
+    color: #aaa;
+    margin-bottom: 35px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.gallery-card {
+    background: #171526;
+    border: 1px solid #352052;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.gallery-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px #713cff55;
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-card h3 {
+    color: white;
+    padding: 12px;
+}
+
+@media (max-width: 700px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 450px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+}/* CUSTOMER REVIEWS */
+
+.testimonials {
+    padding: 70px 8%;
+    text-align: center;
+    background: linear-gradient(135deg, #100b20, #080812);
+}
+
+.testimonials h2 {
+    color: white;
+    font-size: 32px;
+}
+
+.testimonials > p {
+    color: #aaa;
+    margin-bottom: 35px;
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.review-card {
+    background: #191528;
+    border: 1px solid #493071;
+    border-radius: 16px;
+    padding: 30px 20px;
+    transition: 0.3s;
+}
+
+.review-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 0 25px #713cff55;
+}
+
+.review-card p {
+    color: #ddd;
+    line-height: 1.8;
+}
+
+.review-card h3 {
+    color: white;
+}
+
+.review-card span {
+    color: #a78bfa;
+}
+
+.stars {
+    color: #ffc857;
+    font-size: 23px;
+    letter-spacing: 4px;
+}
+
+@media (max-width: 700px) {
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+}/* CONTACT SECTION */
+
+.contact-section {
+    padding: 80px 20px;
+    text-align: center;
+    background: radial-gradient(circle, #241044, #080812 75%);
+}
+
+.contact-section h2 {
+    color: white;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.contact-section p {
+    color: #bbb;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.contact-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.contact-buttons a {
+    text-decoration: none;
+    padding: 15px 28px;
+    border-radius: 10px;
+    color: white;
+    transition: 0.3s;
+}
+
+.contact-email {
+    background: #713cff;
+}
+
+.contact-whatsapp {
+    background: #168c58;
+}
+
+.contact-buttons a:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px #713cff88;
+}/* ASR MOVING SERVICES BAR */
+
+.services-strip {
+    width: 100%;
+    overflow: hidden;
+    background: linear-gradient(90deg, #160b30, #32105c, #160b30);
+    border-top: 1px solid #713cff;
+    border-bottom: 1px solid #713cff;
+    padding: 22px 0;
+}
+
+.services-track {
+    display: flex;
+    width: max-content;
+    gap: 65px;
+    animation: moveServices 22s linear infinite;
+}
+
+.services-track span {
+    color: white;
+    font-size: 19px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+@keyframes moveServices {
+    from {
+        transform: translateX(-10%);
+    }
+
+    to {
+        transform: translateX(100%);
+    }
+}
+
+.services-strip:hover .services-track {
+    animation-play-state: paused;
+}
+/* ASR GAMING SECTION */
+
+.gaming-section {
+    padding: 80px 8%;
+    background: linear-gradient(180deg, #090812, #160b2b, #090812);
+    text-align: center;
+}
+
+.gaming-heading > span {
+    color: #a78bfa;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.gaming-heading h2 {
+    color: white;
+    font-size: 35px;
+    margin: 15px 0;
+}
+
+.gaming-heading p {
+    color: #bbb;
+    line-height: 2;
+    margin-bottom: 40px;
+}
+
+.gaming-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.game-card {
+    background: #171426;
+    border: 1px solid #493071;
+    border-radius: 18px;
+    overflow: hidden;
+    text-align: right;
+    transition: 0.3s;
+}
+
+.game-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 30px #713cff66;
+}
+
+.game-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.game-info {
+    padding: 22px;
+}
+
+.game-status {
+    display: inline-block;
+    color: #c4a7ff;
+    background: #39215d;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.game-info h3 {
+    color: white;
+    margin: 18px 0 10px;
+}
+
+.game-info p {
+    color: #aaa;
+    line-height: 1.8;
+}
+
+.game-info button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 9px;
+    background: #713cff;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: not-allowed;
+    opacity: 0.8;
+}
+
+@media (max-width: 800px) {
+    .gaming-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .gaming-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ASR AMAZON STYLE CART */
+
+.amazon-cart {
+    padding: 45px 6%;
+    min-height: 70vh;
+    background: #090812;
+}
+
+.amazon-cart > h1 {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.cart-layout {
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 25px;
+    align-items: start;
+}
+
+.cart-products,
+.cart-summary {
+    background: #171426;
+    border: 1px solid #34264d;
+    border-radius: 14px;
+    padding: 25px;
+}
+
+.cart-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #49345f;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.cart-top h2,
+.cart-summary h2 {
+    color: white;
+}
+
+.cart-top span {
+    color: #aaa;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 1px solid #34264d;
+}
+
+.cart-item h3 {
+    color: white;
+}
+
+.cart-item p {
+    color: #aaa;
+}
+
+.cart-item strong {
+    color: #b99aff;
+    white-space: nowrap;
+}
+
+.cart-item button,
+.cart-bottom button {
+    background: #39215d;
+    color: white;
+    border: 1px solid #7146a5;
+    padding: 8px 13px;
+    border-radius: 7px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+.cart-summary p {
+    display: flex;
+    justify-content: space-between;
+    color: #ddd;
+    margin: 25px 0;
+}
+
+.cart-summary strong,
+.cart-summary h3 {
+    color: #c4a7ff;
+}
+
+.cart-summary h3 {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+}
+
+.checkout-btn {
+    width: 100%;
+    padding: 13px;
+    background: #713cff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+.cart-summary small {
+    display: block;
+    color: #aaa;
+    margin-top: 12px;
+}
+
+@media (max-width: 800px) {
+    .cart-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+.cart-product-info {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.cart-product-info img {
+    width: 120px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1px solid #49345f;
+}
+
+.cart-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.cart-controls button {
+    background: #39215d;
+    color: white;
+    border: 1px solid #7146a5;
+    padding: 8px 13px;
+    border-radius: 7px;
+    cursor: pointer;
+}
